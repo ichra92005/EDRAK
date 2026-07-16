@@ -1,0 +1,245 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Directeur Admin",
+      "email": "admin@academy.com",
+      "password": "admin",
+      "role": "admin",
+      "isActive": true,
+      "status": "active",
+      "phone": "+213555000001",
+      "createdAt": "2026-07-16T01:27:20.808Z"
+    },
+    {
+      "id": "user-teacher-1",
+      "name": "Dr. Sarah Jenkins",
+      "email": "sarah@academy.com",
+      "password": "teacher",
+      "role": "teacher",
+      "isActive": true,
+      "status": "active",
+      "phone": "+213555000002",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    },
+    {
+      "id": "user-teacher-2",
+      "name": "Prof. Alan Turing",
+      "email": "alan@academy.com",
+      "password": "teacher",
+      "role": "teacher",
+      "isActive": true,
+      "status": "active",
+      "phone": "+213555000003",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    },
+    {
+      "id": "user-student-1",
+      "name": "Alex Mercer",
+      "email": "alex@academy.com",
+      "password": "student",
+      "role": "student",
+      "isActive": true,
+      "status": "active",
+      "phone": "+213555000004",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    },
+    {
+      "id": "user-student-2",
+      "name": "Sophia Chen",
+      "email": "sophia@academy.com",
+      "password": "student",
+      "role": "student",
+      "isActive": true,
+      "status": "active",
+      "phone": "+213555000005",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-1",
+      "title_ar": "دروس دعم الرياضيات - متوسط",
+      "title_fr": "Soutien Scolaire - Mathématiques Moyen",
+      "section_type": "soutien_scolaire",
+      "sub_section": "moyen",
+      "subject": "math",
+      "description_ar": "دروس دعم وتقوية مكثفة في مادة الرياضيات للطور المتوسط تشمل تمارين وحلول نموذجية ومتابعة فردية.",
+      "description_fr": "Cours de soutien intensifs en mathématiques pour le cycle moyen avec exercices corrigés.",
+      "thumbnail": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=80",
+      "price": 4000,
+      "duration_weeks": 12,
+      "teacherId": "user-teacher-1",
+      "teacherName": "Dr. Sarah Jenkins",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    },
+    {
+      "id": "course-2",
+      "title_ar": "اللغة الفرنسية التفاعلية",
+      "title_fr": "Formation Linguistique - Français Interactif",
+      "section_type": "langues",
+      "sub_section": "french",
+      "subject": "french",
+      "description_ar": "دورة تفاعلية لتحسين مهارات التحدث والكتابة باللغة الفرنسية لجميع المستويات.",
+      "description_fr": "Cours interactif pour améliorer les compétences d'expression orale et écrite en français.",
+      "thumbnail": "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=600&q=80",
+      "price": 5000,
+      "duration_weeks": 10,
+      "teacherId": "user-teacher-1",
+      "teacherName": "Dr. Sarah Jenkins",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    },
+    {
+      "id": "course-3",
+      "title_ar": "مساعد صيدلي محترف",
+      "title_fr": "Formation Spécialisée - Assistant en Pharmacie",
+      "section_type": "professionnelle",
+      "sub_section": "pharmacy",
+      "subject": "pharmacy",
+      "description_ar": "تكوين مهني شامل في أساسيات الصيدلة والتعامل مع الأدوية وتسيير المخزون.",
+      "description_fr": "Formation professionnelle complète en assistance de pharmacie et gestion de stock.",
+      "thumbnail": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80",
+      "price": 12000,
+      "duration_weeks": 16,
+      "teacherId": "user-teacher-2",
+      "teacherName": "Prof. Alan Turing",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    }
+  ],
+  "resources": [
+    {
+      "id": "resource-1-1",
+      "courseId": "course-1",
+      "title": "Introduction to Geometry / مقدمة في الهندسة",
+      "type": "pdf",
+      "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "order": 1,
+      "uploadedAt": "2026-07-16T01:27:20.809Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "session-1",
+      "courseId": "course-1",
+      "courseTitle": "Soutien Scolaire - Mathématiques Moyen",
+      "title": "Math Live Solving / حلول نموذجية مباشرة",
+      "scheduledAt": "2026-07-16T01:42:20.809Z",
+      "duration": 60,
+      "meetLink": "https://meet.google.com/abc-defg-hij",
+      "teacherId": "user-teacher-1"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enroll-1",
+      "courseId": "course-1",
+      "userId": "user-student-1",
+      "status": "active",
+      "progress": 50,
+      "completedResources": [
+        "resource-1-1"
+      ],
+      "enrolledAt": "2026-07-16T01:27:20.809Z"
+    },
+    {
+      "id": "enroll-2",
+      "courseId": "course-2",
+      "userId": "user-student-1",
+      "status": "pending_payment",
+      "progress": 0,
+      "completedResources": [],
+      "enrolledAt": "2026-07-16T01:27:20.809Z"
+    }
+  ],
+  "payments": [],
+  "attendance": [
+    {
+      "id": "att-1",
+      "courseId": "course-1",
+      "userId": "user-student-1",
+      "attended": 4,
+      "total": 5,
+      "month": "2026-07"
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw-1",
+      "courseId": "course-1",
+      "title": "Geometry Assignment 1 / واجب الهندسة الأول",
+      "dueDate": "2026-07-19T01:27:20.809Z",
+      "file": "",
+      "submissions": [
+        {
+          "id": "sub-hw-1",
+          "studentId": "user-student-1",
+          "studentName": "Alex Mercer",
+          "file": "/uploads/sample_hw_submission.pdf",
+          "submittedAt": "2026-07-16T01:27:20.809Z",
+          "grade": "",
+          "feedback": ""
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz-1",
+      "courseId": "course-1",
+      "title": "Math Diagnostic Quiz / اختبار الرياضيات التشخيصي",
+      "dueDate": "2026-07-21T01:27:20.809Z",
+      "questions": [
+        {
+          "question": "What is 5 + 7?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "correctOptionIndex": 2
+        },
+        {
+          "question": "Solve for x: 2x - 4 = 10",
+          "options": [
+            "x=5",
+            "x=7",
+            "x=6",
+            "x=8"
+          ],
+          "correctOptionIndex": 1
+        }
+      ],
+      "submissions": []
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat-student1-teacher1",
+      "participants": [
+        "user-student-1",
+        "user-teacher-1"
+      ],
+      "messages": [
+        {
+          "id": "msg-1",
+          "senderId": "user-teacher-1",
+          "senderName": "Dr. Sarah Jenkins",
+          "text": "Hello Alex! Welcome to the course. Let me know if you need help.",
+          "createdAt": "2026-07-16T00:27:20.809Z"
+        }
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Welcome to Edrak Academy / مرحباً بكم في أكاديمية إدراك",
+      "body": "We are thrilled to launch the new e-learning system! / يسعدنا إطلاق النظام التعليمي الجديد!",
+      "target_role": "all",
+      "createdAt": "2026-07-16T01:27:20.809Z"
+    }
+  ],
+  "groups": [],
+  "courseRequests": []
+}

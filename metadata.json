@@ -1,0 +1,6 @@
+{
+  "name": "Private Online Academy",
+  "description": "A private, school-managed e-learning academy platform with custom course resources, live Google Meet sessions, real-time messaging, a course discussion forum, and certificate generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

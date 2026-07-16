@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #007979;
+  --color-secondary: #24B1B1;
+  --color-surface-warm: #FFF0E4;
+  --color-surface-light: #FFE0C5;
+  --color-text-primary: #1A2E2E;
+  --color-text-muted: #5A8080;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom print styles for certificate download */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #certificate-print-area, #certificate-print-area * {
+    visibility: visible;
+  }
+  #certificate-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
+
+/* Base custom styles to align with design rules */
+body {
+  background-color: #FAFAFA;
+  color: #1A2E2E;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom scrollbar for beautiful dashboard lists */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #24B1B1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #007979;
+}
+
